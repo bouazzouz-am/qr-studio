@@ -2,6 +2,14 @@
 
 A fully featured QR code generator built with **Tauri 2**, **React**, **Tailwind CSS v4**, and **shadcn/ui** components.
 
+## Screenshots
+
+| Create                                        | Batch                                          |
+| --------------------------------------------- | ---------------------------------------------- |
+| ![Create a code](docs/screenshots/create.png) | ![Batch generator](docs/screenshots/batch.png) |
+| **History**                                   | **Settings**                                   |
+| ![History](docs/screenshots/history.png)      | ![Settings](docs/screenshots/settings.png)     |
+
 ## Features
 
 - **9 payload types** — URL, plain text, Wi-Fi, contact card (vCard), email, SMS, phone, geo location, and calendar events.
@@ -39,14 +47,14 @@ To change the icon, edit `scripts/generate-icons.py`, run `python scripts/genera
 
 ## Keyboard shortcuts
 
-| Shortcut | Action |
-| --- | --- |
-| `⌘/Ctrl + K` | Command palette |
-| `⌘/Ctrl + Enter` | Generate and save |
-| `⌘/Ctrl + S` | Export PNG |
-| `⌘/Ctrl + Shift + S` | Export SVG |
-| `⌘/Ctrl + Shift + C` | Copy image |
-| `?` | Shortcut help |
+| Shortcut             | Action            |
+| -------------------- | ----------------- |
+| `⌘/Ctrl + K`         | Command palette   |
+| `⌘/Ctrl + Enter`     | Generate and save |
+| `⌘/Ctrl + S`         | Export PNG        |
+| `⌘/Ctrl + Shift + S` | Export SVG        |
+| `⌘/Ctrl + Shift + C` | Copy image        |
+| `?`                  | Shortcut help     |
 
 ## Project layout
 
